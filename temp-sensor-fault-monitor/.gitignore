@@ -1,0 +1,6 @@
+build/
+run_tests
+run_tests.exe
+*.gcov
+*.gcda
+*.gcno
